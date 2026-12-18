@@ -1,0 +1,82 @@
+[
+  {
+    "seed": 42,
+    "steps": 150,
+    "peak_m": 0.03217992186546326,
+    "grasp": false,
+    "distance_m": 0.22802848653878238,
+    "success": false
+  },
+  {
+    "seed": 43,
+    "steps": 150,
+    "peak_m": 0.029999999329447746,
+    "grasp": false,
+    "distance_m": 0.3869085481704011,
+    "success": false
+  },
+  {
+    "seed": 44,
+    "steps": 150,
+    "peak_m": 0.029999999329447746,
+    "grasp": false,
+    "distance_m": 0.4247430031904253,
+    "success": false
+  },
+  {
+    "seed": 45,
+    "steps": 150,
+    "peak_m": 0.029999999329447746,
+    "grasp": false,
+    "distance_m": 0.37331723467795735,
+    "success": false
+  },
+  {
+    "seed": 46,
+    "steps": 150,
+    "peak_m": 0.029999999329447746,
+    "grasp": false,
+    "distance_m": 0.39687117726112137,
+    "success": false
+  },
+  {
+    "seed": 47,
+    "steps": 150,
+    "peak_m": 0.029999999329447746,
+    "grasp": false,
+    "distance_m": 0.2983377931736004,
+    "success": false
+  },
+  {
+    "seed": 48,
+    "steps": 150,
+    "peak_m": 0.029999999329447746,
+    "grasp": false,
+    "distance_m": 0.3632558552346153,
+    "success": false
+  },
+  {
+    "seed": 49,
+    "steps": 150,
+    "peak_m": 0.029999999329447746,
+    "grasp": false,
+    "distance_m": 0.43564459221837415,
+    "success": false
+  },
+  {
+    "seed": 50,
+    "steps": 150,
+    "peak_m": 0.029999999329447746,
+    "grasp": false,
+    "distance_m": 0.38867218845831686,
+    "success": false
+  },
+  {
+    "seed": 51,
+    "steps": 150,
+    "peak_m": 0.029999999329447746,
+    "grasp": false,
+    "distance_m": 0.38355630078603314,
+    "success": false
+  }
+]

@@ -1,0 +1,4 @@
+﻿Опыт;Настройки Colab;Команда запуска;mean_reward;SR;Время, с;Δ mean_reward;Δ успехов из 10;Поведение
+baseline;"EXP_NAME = ""baseline"", NUM_ENVS = 4096, MAX_ITERS = 1001";;1365.12;10/10;4711.5;;;Подъём 10/10, доставка 10/10
+max_iters_500;"EXP_NAME = ""max_iters_500"", NUM_ENVS = 4096, MAX_ITERS = 500";;1195.62;6/10;2388.9;-169.5;-4;Подъём 10/10, доставка 6/10
+box_target_strong;"EXP_NAME = ""box_target_strong"", NUM_ENVS = 4096, MAX_ITERS = 1001, env_cfg.reward_config.scales.box_target = 40.0";;1094.59;0/10;4708.4;-270.53;-10;Подъём 0/10, доставка 0/10

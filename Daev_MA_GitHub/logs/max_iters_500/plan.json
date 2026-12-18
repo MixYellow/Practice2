@@ -1,0 +1,9 @@
+{
+  "path": "logs/max_iters_500",
+  "n": 4096,
+  "iterations": 500,
+  "change": {},
+  "episodes": 10,
+  "source": "SourceCraft 70ea0fe0e039846126bd0f87f38738b710a0d515",
+  "version": "466b08c6df2a2da9a2e37010c27363445a678b50b8312cea1a3550f333b98f7f"
+}
